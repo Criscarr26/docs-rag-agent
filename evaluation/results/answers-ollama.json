@@ -1,0 +1,409 @@
+{
+  "engine": "ollama:qwen2.5:7b",
+  "correct_answers": "28/30",
+  "answers_citing_the_right_section": "27/30",
+  "correct_refusals": "10/10",
+  "mean_seconds_with_model": 19.0,
+  "details": [
+    {
+      "question": "For how many months is a new compressor covered?",
+      "answerable": true,
+      "answer": "A new compressor is covered for 12 months [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 34.8
+    },
+    {
+      "question": "Is damage caused by lightning covered by the warranty?",
+      "answerable": true,
+      "answer": "Damage caused by lightning is not covered by the warranty [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 18.3
+    },
+    {
+      "question": "I sold my washer. Does the new owner keep the warranty?",
+      "answerable": true,
+      "answer": "Yes, the new owner keeps the remaining warranty time by presenting the service order number [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 17.4
+    },
+    {
+      "question": "What do I need to make a warranty claim?",
+      "answerable": true,
+      "answer": "You need to provide the service order number when making a claim. No receipt is needed if the order is in the company's system. [1]",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 21.3
+    },
+    {
+      "question": "Do I get my deposit back if the supplier already shipped the part?",
+      "answerable": true,
+      "answer": "No, you do not get your deposit back if the supplier has already shipped the part [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 20.3
+    },
+    {
+      "question": "What is the maximum refund that can be paid in cash?",
+      "answerable": true,
+      "answer": "The maximum refund that can be paid in cash is RD$3,000 [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 16.3
+    },
+    {
+      "question": "Who has to approve a refund of RD$9,000?",
+      "answerable": true,
+      "answer": "A supervisor has to approve a refund of RD$9,000 [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 16.2
+    },
+    {
+      "question": "For how long are call recordings stored?",
+      "answerable": true,
+      "answer": "Call recordings are stored for 90 days [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 14.2
+    },
+    {
+      "question": "Can a technician take pictures of people in my home?",
+      "answerable": true,
+      "answer": "No, technicians do not photograph people in the home [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 16.6
+    },
+    {
+      "question": "How fast are customers told about a leak of personal data?",
+      "answerable": true,
+      "answer": "Customers are informed within 72 hours of confirming the incident. [1]",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 14.1
+    },
+    {
+      "question": "How much is the labor to repair an air conditioner?",
+      "answerable": true,
+      "answer": "The labor to repair an air conditioner is RD$3,200 [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 18.2
+    },
+    {
+      "question": "Is there emergency service in zone C?",
+      "answerable": true,
+      "answer": "No emergency service is available in zone C [2].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 19.1
+    },
+    {
+      "question": "What discount do older customers receive?",
+      "answerable": true,
+      "answer": "Customers over 65 receive a 10% discount on labor [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 16.8
+    },
+    {
+      "question": "Do technicians visit on Sundays?",
+      "answerable": true,
+      "answer": "No, regular visits are not scheduled on Sundays or national holidays. [1]",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 19.9
+    },
+    {
+      "question": "How long does the technician wait if nobody opens the door?",
+      "answerable": true,
+      "answer": "The technician waits 15 minutes if nobody answers the door [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 19.2
+    },
+    {
+      "question": "What happens with the fee if the technician arrives very late?",
+      "answerable": true,
+      "answer": "If the technician arrives more than 60 minutes after the end of the window, the visit fee is not charged [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 18.0
+    },
+    {
+      "question": "How many times can I move my appointment for free?",
+      "answerable": true,
+      "answer": "An appointment can be moved up to two times at no cost [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 12.3
+    },
+    {
+      "question": "How many days do I have to report that a technician broke something?",
+      "answerable": true,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": false,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 17.7
+    },
+    {
+      "question": "How long does a special-order part take to arrive?",
+      "answerable": true,
+      "answer": "A special-order part takes 10 to 15 business days to arrive [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 18.1
+    },
+    {
+      "question": "Can refurbished components be used in gas lines?",
+      "answerable": true,
+      "answer": "No, refurbished parts are never used in gas lines [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 16.0
+    },
+    {
+      "question": "How long must I wait before touching the capacitor of an air conditioner?",
+      "answerable": true,
+      "answer": "Wait 5 minutes after disconnecting an air conditioner and discharge the capacitor with an insulated resistor before touching its terminals [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 15.8
+    },
+    {
+      "question": "From what weight do two people have to carry an appliance?",
+      "answerable": true,
+      "answer": "Two technicians move any appliance of more than 25 kg [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 14.3
+    },
+    {
+      "question": "What temperature should the freezer have?",
+      "answerable": true,
+      "answer": "The freezer should be at -18 °C [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 14.6
+    },
+    {
+      "question": "I just moved my refrigerator. When can I plug it in?",
+      "answerable": true,
+      "answer": "You should wait 4 hours before plugging in the refrigerator after moving it [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 12.8
+    },
+    {
+      "question": "My washing machine shakes a lot. What should I check?",
+      "answerable": true,
+      "answer": "Check that the washer is level and that any shipping bolts were removed. Also, ensure that no heavy items are causing the vibration by adding towels if necessary [2].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 20.4
+    },
+    {
+      "question": "Which setting is recommended for the air conditioner?",
+      "answerable": true,
+      "answer": "The recommended setting is 24 °C [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 12.5
+    },
+    {
+      "question": "Why is the flame of my stove yellow?",
+      "answerable": true,
+      "answer": "A yellow or orange flame indicates that the burner is dirty or the air mix is incorrect, which can produce carbon monoxide [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 17.4
+    },
+    {
+      "question": "Do you repair microwaves?",
+      "answerable": true,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": false,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 17.9
+    },
+    {
+      "question": "How many vacation days does an employee get after five years?",
+      "answerable": true,
+      "answer": "Employees have 18 working days of paid vacation after five years [1].",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 33.5
+    },
+    {
+      "question": "What is the largest tip that an employee can accept?",
+      "answerable": true,
+      "answer": "Employees can accept tips of up to RD$500. [1][2]",
+      "refused": false,
+      "correct": true,
+      "cites_gold": true,
+      "model_called": true,
+      "seconds": 28.2
+    },
+    {
+      "question": "What is the salary of a senior technician?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 23.0
+    },
+    {
+      "question": "Can I pay with cryptocurrency or in monthly installments?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 30.5
+    },
+    {
+      "question": "Which company insures the vehicles?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 22.5
+    },
+    {
+      "question": "How do I reset the password of my Wi-Fi router?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 9.7
+    },
+    {
+      "question": "What time does the pharmacy next to the office close?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 22.0
+    },
+    {
+      "question": "What was the profit of the company last year?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 33.3
+    },
+    {
+      "question": "How much does it cost to repair a television screen?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 17.0
+    },
+    {
+      "question": "Who won the baseball championship in 2025?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": false,
+      "seconds": 0.0
+    },
+    {
+      "question": "How many employees work in the warehouse?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 26.5
+    },
+    {
+      "question": "What is the maximum speed of a company vehicle on the highway?",
+      "answerable": false,
+      "answer": "I could not find this in the documents.",
+      "refused": true,
+      "correct": true,
+      "cites_gold": false,
+      "model_called": true,
+      "seconds": 3.8
+    }
+  ]
+}

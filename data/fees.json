@@ -1,0 +1,9 @@
+{
+  "note": "Synthetic fees of a fictional company. They match service-areas-and-fees.md.",
+  "currency": "DOP",
+  "visit_fee": {"A": 900, "B": 1200, "C": 1800},
+  "labor": {"refrigerator": 2800, "washer": 2200, "air conditioner": 3200, "stove": 1800},
+  "emergency_surcharge": 0.40,
+  "emergency_zones": ["A", "B"],
+  "senior_discount": 0.10
+}

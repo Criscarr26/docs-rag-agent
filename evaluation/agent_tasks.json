@@ -1,0 +1,26 @@
+{
+  "note": "Synthetic tasks for the agent. 'tool' is the tool that must be used successfully, or null when the sources are enough. 'expected' works as in questions.json; an empty list means that the agent must refuse.",
+  "today": "2026-12-19",
+  "tasks": [
+    {"question": "What is the price of an air conditioner repair in San Cristóbal?", "tool": "repair_quote", "expected": ["3,200|3200"]},
+    {"question": "How much would I pay for a stove repair in the Distrito Nacional if I am 70 years old?", "tool": "repair_quote", "expected": ["1,620|1620"]},
+    {"question": "I only want a diagnosis of my refrigerator in Boca Chica. What is the price?", "tool": "repair_quote", "expected": ["1,800|1800"]},
+    {"question": "How much is an emergency repair of a refrigerator in the Distrito Nacional?", "tool": "repair_quote", "expected": ["3,920|3920"]},
+    {"question": "Multiply 3 units by RD$1,700.", "tool": "calculator", "expected": ["5,100|5100"]},
+    {"question": "What is 2800 plus 40 percent of 2800?", "tool": "calculator", "expected": ["3,920|3920"]},
+    {"question": "What is 1250 divided by 8?", "tool": "calculator", "expected": ["156.25"]},
+    {"question": "How many days are there until 2027-03-01?", "tool": "days_until", "expected": ["72"]},
+    {"question": "How many days have passed since 2026-12-01?", "tool": "days_until", "expected": ["18"]},
+    {"question": "What should I do if I smell gas at home?", "tool": null, "expected": ["911|valve"]},
+    {"question": "How often should I wash the filters of my air conditioner?", "tool": null, "expected": ["2 weeks|two weeks"]},
+    {"question": "Can you give me the telephone number of the mayor?", "tool": null, "expected": []},
+    {"question": "What would a refrigerator repair cost for my grandmother? She is 80 and lives in zone B.", "tool": "repair_quote", "expected": ["2,520|2520"]},
+    {"question": "Quote an urgent stove repair in Santo Domingo Norte.", "tool": "repair_quote", "expected": ["2,520|2520"]},
+    {"question": "Can I get an emergency washer repair in Los Alcarrizos?", "tool": null, "expected": ["no|not"]},
+    {"question": "If I pay 900 pesos for each of 4 visits, how much is it in total?", "tool": "calculator", "expected": ["3,600|3600"]},
+    {"question": "Subtract 1,250 from 10,000.", "tool": "calculator", "expected": ["8,750|8750"]},
+    {"question": "How many days remain until 2026-12-31?", "tool": "days_until", "expected": ["12|twelve"]},
+    {"question": "What does the error code A6 mean?", "tool": null, "expected": ["outdoor fan"]},
+    {"question": "Which bank does the company use?", "tool": null, "expected": []}
+  ]
+}

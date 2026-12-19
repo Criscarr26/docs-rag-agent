@@ -1,0 +1,305 @@
+{
+  "engine": "ollama:qwen2.5:7b",
+  "right_tool": "18/20",
+  "correct": "19/20",
+  "mean_seconds": 42.1,
+  "details": [
+    {
+      "question": "What is the price of an air conditioner repair in San Cristóbal?",
+      "expected_tool": "repair_quote",
+      "calls": [
+        {
+          "name": "repair_quote",
+          "arguments": {
+            "zone": "C",
+            "appliance": "air conditioner"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The price of an air conditioner repair in San Cristóbal is RD$3,200. [1]",
+      "correct": true,
+      "seconds": 28.1
+    },
+    {
+      "question": "How much would I pay for a stove repair in the Distrito Nacional if I am 70 years old?",
+      "expected_tool": "repair_quote",
+      "calls": [
+        {
+          "name": "repair_quote",
+          "arguments": {
+            "appliance": "stove",
+            "zone": "A",
+            "over_65": true,
+            "service": "repair"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The total cost for a stove repair visit in the Distrito Nacional, considering you are 70 years old, would be RD$1,620. [1]",
+      "correct": true,
+      "seconds": 71.0
+    },
+    {
+      "question": "I only want a diagnosis of my refrigerator in Boca Chica. What is the price?",
+      "expected_tool": "repair_quote",
+      "calls": [],
+      "right_tool": false,
+      "answer": "The visit fee for Boca Chica (Zone C) is RD$1,800. Since you only want a diagnosis and do not proceed with the repair, the visit fee is the only charge. [2]",
+      "correct": true,
+      "seconds": 23.4
+    },
+    {
+      "question": "How much is an emergency repair of a refrigerator in the Distrito Nacional?",
+      "expected_tool": "repair_quote",
+      "calls": [
+        {
+          "name": "repair_quote",
+          "arguments": {
+            "appliance": "refrigerator",
+            "zone": "A",
+            "emergency": true
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The emergency repair of a refrigerator in the Distrito Nacional costs RD$3,920. This includes a labor charge of RD$2,800 and an emergency surcharge of RD$1,120. [2] [3]",
+      "correct": true,
+      "seconds": 50.2
+    },
+    {
+      "question": "Multiply 3 units by RD$1,700.",
+      "expected_tool": "calculator",
+      "calls": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "3 * 1700"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The cost for maintaining 3 air conditioners is RD$5,100. [1]",
+      "correct": true,
+      "seconds": 43.5
+    },
+    {
+      "question": "What is 2800 plus 40 percent of 2800?",
+      "expected_tool": "calculator",
+      "calls": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "2800 + 2800 * 0.4"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The result is 3920.",
+      "correct": true,
+      "seconds": 40.7
+    },
+    {
+      "question": "What is 1250 divided by 8?",
+      "expected_tool": "calculator",
+      "calls": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "1250 / 8"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The result of 1250 divided by 8 is 156.25.",
+      "correct": true,
+      "seconds": 36.8
+    },
+    {
+      "question": "How many days are there until 2027-03-01?",
+      "expected_tool": "days_until",
+      "calls": [
+        {
+          "name": "days_until",
+          "arguments": {
+            "day": "2027-03-01"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "There are 72 days until March 1, 2027.",
+      "correct": true,
+      "seconds": 20.9
+    },
+    {
+      "question": "How many days have passed since 2026-12-01?",
+      "expected_tool": "days_until",
+      "calls": [
+        {
+          "name": "days_until",
+          "arguments": {
+            "day": "2026-12-01"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "18 days have passed since December 1, 2026.",
+      "correct": true,
+      "seconds": 44.9
+    },
+    {
+      "question": "What should I do if I smell gas at home?",
+      "expected_tool": null,
+      "calls": [],
+      "right_tool": true,
+      "answer": "If you smell gas at home, you should close the valve of the cylinder, open the windows, and leave the home. Do not touch any switch and call 911 from outside. Wait for the emergency service to declare the area safe before returning home. [1] [2]",
+      "correct": true,
+      "seconds": 33.7
+    },
+    {
+      "question": "How often should I wash the filters of my air conditioner?",
+      "expected_tool": null,
+      "calls": [],
+      "right_tool": true,
+      "answer": "You should wash the filters of your air conditioner every 2 weeks with water and mild soap, and dry them in the shade [1].",
+      "correct": true,
+      "seconds": 22.8
+    },
+    {
+      "question": "Can you give me the telephone number of the mayor?",
+      "expected_tool": null,
+      "calls": [
+        {
+          "name": "search_documents",
+          "arguments": {
+            "query": "mayor telephone number"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "I could not find this in the documents.",
+      "correct": true,
+      "seconds": 48.2
+    },
+    {
+      "question": "What would a refrigerator repair cost for my grandmother? She is 80 and lives in zone B.",
+      "expected_tool": "repair_quote",
+      "calls": [],
+      "right_tool": false,
+      "answer": "Based on the information provided, a standard repair for a refrigerator in zone B would cost RD$1,200. Since your grandmother is over 65, there would be no additional charge. Therefore, the repair would cost RD$1,200. [2]",
+      "correct": false,
+      "seconds": 61.2
+    },
+    {
+      "question": "Quote an urgent stove repair in Santo Domingo Norte.",
+      "expected_tool": "repair_quote",
+      "calls": [
+        {
+          "name": "repair_quote",
+          "arguments": {
+            "emergency": true,
+            "service": "repair",
+            "appliance": "stove",
+            "zone": "B"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The quote for an urgent stove repair in Santo Domingo Norte is RD$2,520, which includes RD$1,800 for labor and an RD$720 emergency surcharge. The visit fee is not applicable since the repair will be approved during the visit. Parts are quoted separately. [1]",
+      "correct": true,
+      "seconds": 60.8
+    },
+    {
+      "question": "Can I get an emergency washer repair in Los Alcarrizos?",
+      "expected_tool": null,
+      "calls": [
+        {
+          "name": "repair_quote",
+          "arguments": {
+            "service": "repair",
+            "appliance": "washer",
+            "zone": "C",
+            "emergency": true
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "No emergency washer repair service is available in Los Alcarrizos, as it falls under zone C and emergency service is not provided there [1].",
+      "correct": true,
+      "seconds": 70.6
+    },
+    {
+      "question": "If I pay 900 pesos for each of 4 visits, how much is it in total?",
+      "expected_tool": "calculator",
+      "calls": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "900 * 4"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The total cost for 4 visits, each costing 900 pesos, is 3600 pesos.",
+      "correct": true,
+      "seconds": 27.5
+    },
+    {
+      "question": "Subtract 1,250 from 10,000.",
+      "expected_tool": "calculator",
+      "calls": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "10000 - 1250"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "The result of subtracting 1,250 from 10,000 is 8,750 [1].",
+      "correct": true,
+      "seconds": 53.0
+    },
+    {
+      "question": "How many days remain until 2026-12-31?",
+      "expected_tool": "days_until",
+      "calls": [
+        {
+          "name": "days_until",
+          "arguments": {
+            "day": "2026-12-31"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "There are 12 days remaining until December 31, 2026.",
+      "correct": true,
+      "seconds": 37.7
+    },
+    {
+      "question": "What does the error code A6 mean?",
+      "expected_tool": null,
+      "calls": [],
+      "right_tool": true,
+      "answer": "The error code A6 means Outdoor fan blocked [1].",
+      "correct": true,
+      "seconds": 20.7
+    },
+    {
+      "question": "Which bank does the company use?",
+      "expected_tool": null,
+      "calls": [
+        {
+          "name": "search_documents",
+          "arguments": {
+            "query": "company bank"
+          }
+        }
+      ],
+      "right_tool": true,
+      "answer": "I could not find this in the documents.",
+      "correct": true,
+      "seconds": 46.6
+    }
+  ]
+}

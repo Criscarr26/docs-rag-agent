@@ -1,0 +1,128 @@
+{
+  "k": 4,
+  "threshold": 0.15,
+  "threshold_chosen_with_development_questions": 0.15,
+  "threshold_sweep": [
+    {
+      "threshold": 0.05,
+      "accepted": "16/16",
+      "rejected": "1/8"
+    },
+    {
+      "threshold": 0.1,
+      "accepted": "16/16",
+      "rejected": "2/8"
+    },
+    {
+      "threshold": 0.15,
+      "accepted": "16/16",
+      "rejected": "2/8"
+    },
+    {
+      "threshold": 0.2,
+      "accepted": "15/16",
+      "rejected": "2/8"
+    },
+    {
+      "threshold": 0.25,
+      "accepted": "15/16",
+      "rejected": "4/8"
+    },
+    {
+      "threshold": 0.3,
+      "accepted": "15/16",
+      "rejected": "4/8"
+    },
+    {
+      "threshold": 0.35,
+      "accepted": "14/16",
+      "rejected": "4/8"
+    },
+    {
+      "threshold": 0.4,
+      "accepted": "11/16",
+      "rejected": "4/8"
+    },
+    {
+      "threshold": 0.45,
+      "accepted": "10/16",
+      "rejected": "5/8"
+    },
+    {
+      "threshold": 0.5,
+      "accepted": "7/16",
+      "rejected": "6/8"
+    },
+    {
+      "threshold": 0.55,
+      "accepted": "7/16",
+      "rejected": "6/8"
+    },
+    {
+      "threshold": 0.6,
+      "accepted": "7/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.65,
+      "accepted": "6/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.7,
+      "accepted": "4/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.75,
+      "accepted": "3/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.8,
+      "accepted": "3/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.85,
+      "accepted": "3/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.9,
+      "accepted": "3/16",
+      "rejected": "7/8"
+    },
+    {
+      "threshold": 0.95,
+      "accepted": "3/16",
+      "rejected": "7/8"
+    }
+  ],
+  "search": {
+    "bm25": {
+      "recall@1": 0.933,
+      "recall@4": 1.0,
+      "mrr": 0.967,
+      "answerable_accepted": "30/30",
+      "unanswerable_rejected": "1/10",
+      "misses": []
+    },
+    "vector": {
+      "recall@1": 0.9,
+      "recall@4": 1.0,
+      "mrr": 0.95,
+      "answerable_accepted": "30/30",
+      "unanswerable_rejected": "1/10",
+      "misses": []
+    },
+    "hybrid": {
+      "recall@1": 0.933,
+      "recall@4": 1.0,
+      "mrr": 0.967,
+      "answerable_accepted": "30/30",
+      "unanswerable_rejected": "1/10",
+      "misses": []
+    }
+  }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docs RAG Agent</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header>
+    <h1>Docs RAG Agent</h1>
+    <p id="engine">Connecting</p>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <section aria-labelledby="documents-title">
+        <h2 id="documents-title">Documents</h2>
+        <p id="documents-empty" hidden>There are no documents yet. Add your own files, or load the synthetic company.</p>
+        <ul id="documents"></ul>
+        <form id="upload">
+          <label class="button" for="file">Add files</label>
+          <input id="file" type="file" accept=".md,.txt,.pdf" multiple>
+          <button id="samples" type="button">Load samples</button>
+        </form>
+        <p class="hint">Markdown, text or PDF, up to 10 MB each.</p>
+        <p id="documents-status" role="status"></p>
+      </section>
+
+      <section aria-labelledby="conversations-title">
+        <h2 id="conversations-title">Conversations</h2>
+        <button id="new" type="button">New conversation</button>
+        <ul id="conversations"></ul>
+      </section>
+    </aside>
+
+    <main>
+      <div id="messages" aria-live="polite">
+        <div id="welcome">
+          <p>Ask about the documents. Every answer shows the sections that support it, and the steps that were followed.</p>
+          <ul id="examples">
+            <li><button type="button">How long is the warranty on a new compressor?</button></li>
+            <li><button type="button">How much does an emergency washer repair cost in Santo Domingo Este for someone over 65?</button></li>
+            <li><button type="button">How many days are left until 2027-01-15?</button></li>
+            <li><button type="button">What is the salary of a senior technician?</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <form id="ask">
+        <label for="question">Question</label>
+        <textarea id="question" rows="2" minlength="3" maxlength="1000" required></textarea>
+        <div class="row">
+          <label class="check"><input id="tools" type="checkbox" checked> Use tools (prices, arithmetic, dates)</label>
+          <button id="send" type="submit" class="primary">Ask</button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
