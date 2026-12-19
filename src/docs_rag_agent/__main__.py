@@ -99,7 +99,9 @@ def run_evaluation(assistant: Assistant, answers: bool, agent: bool, output: Pat
         "search": search_metrics(retriever, questions["test"], k, threshold),
     }
     output.mkdir(parents=True, exist_ok=True)
-    (output / "search.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (output / "search.json").write_text(
+        json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
+    )
     print(f"Threshold in use: {threshold}. Best threshold with the development questions: {chosen}\n")
     print(f"{'method':<8} {'recall@1':>9} {f'recall@{k}':>9} {'MRR':>6} {'accepted':>9} {'rejected':>9}")
     for method, row in report["search"].items():
@@ -117,7 +119,7 @@ def run_evaluation(assistant: Assistant, answers: bool, agent: bool, output: Pat
         )
     for name, result in results.items():
         text = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
-        (output / f"{name}-{settings.llm}.json").write_text(text, encoding="utf-8")
+        (output / f"{name}-{settings.llm}.json").write_text(text, encoding="utf-8", newline="\n")
         print(f"\n{name}\n" + "\n".join(f"  {key}: {value}" for key, value in result.items() if key != "details"))
 
 
